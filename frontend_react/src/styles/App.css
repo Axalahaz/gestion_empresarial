@@ -1,0 +1,75 @@
+body { 
+    background-color: #b4b4b4;
+    font-family: Arial, sans-serif; 
+}
+
+.mi-card {
+    margin: auto;
+    width: 90%;   /* ancho fijo */
+    height: 50%;  /* alto fijo */
+}
+
+.presentacion h1 {
+    border-bottom: 1px solid rgb(97, 97, 97);
+    padding-bottom: 10px;
+}
+
+.login-container {
+    display: flex;
+    margin: auto;
+    margin-top: 5%;
+    justify-content: center;
+    align-items: center;
+    width: 50%;   /* ancho fijo */
+}
+
+
+.table-scroll {
+    max-height: 220px;
+    overflow-y: auto;
+    overflow-x: auto;    
+    font-size: 0.8rem;
+}
+
+.table-scroll td, .table-scroll th{
+    min-width: 110px; 
+}
+
+.modal-form-edit {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+.modal-form-edit select, .modal-form-edit input{
+    width:350px;
+}
+
+.modal-form-edit label {
+    width: 40%;
+}
+
+.mi-nav .nav-item {
+    align-content: center;
+    cursor: pointer;             
+    transition: background 0.5s; 
+    border-radius: 0.5rem;     
+    margin: 0 0.5rem;       
+    padding: 10px;
+}
+
+.mi-nav .nav-item:hover {
+    background-color: #969595;   /* Color azul al pasar el mouse */
+}
+
+.mi-nav .nav-item.active {
+    background-color: #0d6efd; /* color de fondo del item activo */
+    color: white;               /* texto blanco */
+    font-weight: bold;
+    margin: 0;
+}
+
+.mi-nav .nav-button {
+    margin-left: 10px;
+}
+
